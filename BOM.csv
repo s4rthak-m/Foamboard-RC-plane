@@ -1,0 +1,19 @@
+Component,Category,Qty,Unit Price (INR),Total (INR),Total (USD),Status,Source / Link,Notes
+RS2205 2300KV Brushless Motor (CCW),Propulsion,1,0,0,0.00,Owned,Already Owned,Motor for the plane (pusher slot)
+Simonk 30A BLDC ESC,Propulsion,1,0,0,0.00,Owned,Already Owned,Speed controller for motor + 5V rail
+Bonka 1000mAh 3S 35C XT60 LiPo,Power,1,1354,1354,14.66,To Buy,https://xyzhobby.com/product/bonka-1000-mah-u2-series-ultra-light-3s-11-1v-35c-xt60-in-india/,3S 11.1V flight battery
+Orange HD 5045 2-Blade Props (2 Pairs),Propulsion,1,302,302,3.27,To Buy,https://robu.in/product/orange-hd-propellers-50455x4-5-glass-fiber-nylon-bullnose-2cw2ccw-2pairs-black/,5x4.5 inch 2-blade props (4 pcs)
+MG90S 9g Metal Gear Servo,Actuators,2,0,0,0.00,Owned,Already Owned,Left & right elevon servos
+ESP32-C3 Super Mini Board,Avionics,1,249,249,2.70,To Buy,https://ifuturetech.org/product/esp32-c3-supermini-wifi-bluetooth-development-board/,Main flight controller MCU
+MPU-6050 6-Axis Sensor Module,Avionics,1,0,0,0.00,Owned,Already Owned,I2C gyro/accelerometer stabilizer
+HotRC HT-10A + F-10A PWM Combo,Radio,1,0,0,0.00,Owned,Already Owned,10CH transmitter & PWM receiver
+XT60 Male/Female Connector Pair,Power,1,0,0,0.00,Owned,Already Owned,Battery plug for ESC
+3x4 Inch Stripboard (Vero Board),Wiring,1,0,0,0.00,Owned,Already Owned,Carrier board for soldering wiring
+1k Ohm 0.25W Metal Film Resistor (x10),Wiring,1,0,0,0.00,Owned,Already Owned,Voltage divider resistor
+2.2k Ohm 0.25W Metal Film Resistor (x10),Wiring,1,0,0,0.00,Owned,Already Owned,Voltage divider resistor
+470uF 25V Electrolytic Cap (1 pc),Wiring,1,3.80,3.80,0.04,To Buy,https://robu.in/product/470uf-25v-electrolytic-capacitor-pack-of-3/,5V power smoothing capacitor
+5mm Heat Shrink Tube (1 m),Wiring,1,17,17,0.18,To Buy,https://robocraze.com/products/5mm-heat-shrink-tube-black-1-meter,Wire joint insulation
+IMAX B6 80W 6A Balance Charger,Charging,1,1720,1720,18.62,To Buy,https://quartzcomponents.com/products/imax-b6-80w-6a-charger-discharger-1-6-cells,3S LiPo balance charger
+M3 x 8mm Allen Screws (5 pcs),Hardware,1,69,69,0.75,To Buy,https://robu.in/product/m3-x-8mm-socket-button-head-cap-allen-ss-304-screw-dia-3mm-length-8mm-black-10-pcs/,Motor mount screws
+M5 Nyloc Nut,Hardware,1,10,10,0.11,To Buy,Purchased from local store,Prop shaft lock nut
+TOTAL GRANT REQUEST,,,,3724.80,40.32,,,Excludes shipping (1 USD = 92.39 INR)
